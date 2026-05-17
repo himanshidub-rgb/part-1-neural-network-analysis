@@ -1,0 +1,4 @@
+Experiment,Accuracy
+"16-8 neurons, relu, 20 epochs",0.84
+"32-16 neurons, relu, 30 epochs",0.86
+"16 neurons, tanh, 20 epochs",0.82
